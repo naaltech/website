@@ -1,3 +1,7 @@
+---
+import CurrentYear from "@/components/CurrentYear.astro"
+---
+
 <footer class="bg-gray-100 border-t border-gray-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
     <div class="grid md:grid-cols-3 gap-8">
@@ -47,7 +51,7 @@
       </div>
     </div>
     <div class="border-t border-gray-200 mt-6 pt-6 text-center text-sm text-gray-500">
-      <p class="mb-2">&copy; {new Date().getFullYear()} Nevzat Ayaz Anadolu Lisesi Teknoloji Kulübü. | Bu proje <a href="https://raw.githubusercontent.com/naaltech/website/refs/heads/main/LICENSE" class="hover:text-gray-600 underline">GPLv3</a> ile lisanslanmıştır.</p>
+      <p class="mb-2">&copy; <CurrentYear /> Nevzat Ayaz Anadolu Lisesi Teknoloji Kulübü. | Bu proje <a href="https://raw.githubusercontent.com/naaltech/website/refs/heads/main/LICENSE" class="hover:text-gray-600 underline">GPLv3</a> ile lisanslanmıştır.</p>
       <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4 text-xs text-gray-400">
         <p>
           Fiscally sponsored by <a href="https://the.hackfoundation.org/" class="hover:text-gray-600 underline">The Hack Foundation</a>, a 501(c)(3) nonprofit (EIN: 81-2908499)</p>
